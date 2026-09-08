@@ -64,5 +64,5 @@ A CAN telemetry and IMU validation project focused on vehicle operating-state an
 ## Contact
 
 * [Portfolio](https://portfolio-rust-kappa-38.vercel.app)
-* [LinkedIn](https://linkedin.com/in/haneul-jang-1b8b9a190/)
+* [LinkedIn](https://linkedin.com/in/haneul-jang-data-analyst/)
 * Email: `haneul110721@gmail.com`
