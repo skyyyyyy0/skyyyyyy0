@@ -2,67 +2,40 @@
 
 ### Data Analyst | Python · SQL · Tableau · AWS
 
-I'm a Data Analyst based in the New York City metropolitan area. I enjoy the part of analytics that happens before a dashboard is built: understanding messy source data, checking whether the numbers can be trusted, and turning the results into something a team can use.
+I'm a Data Analyst based in the New York City metropolitan area, with experience working with vehicle telemetry and operational data.
 
-Most of my recent work has focused on vehicle telemetry and operational data. I use Python and SQL for data preparation and validation, Tableau for reporting, and AWS for data storage and analysis.
+I use Python and SQL to clean, validate, and analyze data, and Tableau to communicate findings. I'm particularly interested in understanding operational performance, building reliable metrics, and turning complex data into practical insights.
 
-I'm currently completing an M.S. in Mathematics at the City College of New York.
+I'm currently completing an M.S. in Mathematics at the City College of New York, with an expected graduation in May 2027.
 
 ## Featured Projects
 
-### [Fleet Telematics Analytics](https://github.com/skyyyyyy0/fleet-telemetry-analytics)
+### [Fleet DPF Performance Analytics](https://github.com/skyyyyyy0/fleet-dpf-performance-analytics)
 
-A before-and-after analysis of fleet performance using Geotab telemetry data.
+An end-to-end analysis of diesel particulate filter (DPF) performance, focusing on soot accumulation and regeneration patterns across three commercial vehicle profiles using synthetic telemetry data.
 
-* Processed approximately **1.7 million event-driven records** from **12 commercial vehicles**
-* Built a Python pipeline to create installation-aligned analysis periods
-* Added data-quality checks for timestamps, missing signals, cumulative counters, and irregular reporting intervals
-* Developed **FEI-Lite**, a four-component framework covering fuel efficiency, RPM behavior, idling, and driving stability
-* Built **three Tableau dashboards** for fleet- and vehicle-level review
-* Identified **4 improving and 8 declining vehicles** after installation
+- Processed 48,608 raw telemetry records and implemented 68 data quality checks.
+- Built a reproducible analytical workflow using Python and SQL.
+- Developed distance- and engine-hour-normalized KPIs to compare before-and-after performance.
+- Identified a 10.42% decrease in distance-normalized and a 13.65% decrease in engine-hour-normalized soot accumulation rates in the simulated dataset.
+- Conducted sensitivity analysis to evaluate how anomaly handling and analytical assumptions affected the results.
+- Built an interactive Tableau dashboard for fleet- and vehicle-level performance analysis.
 
-**Tools:** Python, pandas, Geotab API, Tableau, AWS
+**Tools:** Python, pandas, NumPy, SQL, DuckDB, Matplotlib, Tableau
 
----
-
-### [CACE Fuel Diagnostics](https://github.com/skyyyyyy0/cace-fuel-diagnostics)
-
-A physics-first prototype for estimating expected fuel consumption under different operating conditions.
-
-* Built an OLS Physics Baseline using RPM, engine load, and their interaction
-* Added a Random Forest model to predict the remaining physics residual
-* Improved untouched final-test MAE by **2.64%**
-* Evaluated the model using chronological and Leave-One-Vehicle-Out validation
-* Used SHAP and actual-versus-expected analysis to identify vehicle and operating-condition review signals
-
-The model is presented as a diagnostic prototype rather than a production fuel-efficiency score.
-
-**Tools:** Python, pandas, scikit-learn, Random Forest, SHAP, Matplotlib
-
----
-
-### [Vehicle CAN Analysis](https://github.com/skyyyyyy0/vehicle-can-analysis)
-
-A CAN telemetry and IMU validation project focused on vehicle operating-state analysis.
-
-* Analyzed more than **1.9 million telemetry records**
-* Built data-validation and feature-engineering workflows for CAN and IMU signals
-* Achieved **0.8500 Macro F1** and **0.8333 Balanced Accuracy**
-* Completed **41 Python-to-Athena validation checks**
-* Built an interactive Tableau dashboard to communicate the results
-
-**Tools:** Python, SQL, AWS Athena, CAN/J1939, Tableau
+[GitHub Repository](https://github.com/skyyyyyy0/fleet-dpf-performance-analytics) | [Interactive Tableau Dashboard](https://public.tableau.com/app/profile/haneul.jang/viz/DPFSootAccumulationRegenerationAnalysisSyntheticData/DPFSootPerformanceAnalysis_1)
 
 ## Technical Skills
 
-* **Data Analysis:** Python, pandas, NumPy, SQL, Excel
-* **Visualization:** Tableau, Matplotlib, dashboard design
-* **Data Engineering:** AWS S3, AWS Athena, ETL pipelines, data validation, Geotab API
-* **Machine Learning:** scikit-learn, Random Forest, OLS, XGBoost, SHAP
-* **Development:** Git, GitHub, Jupyter Notebook
+- **Data Analysis:** Python, pandas, NumPy, SQL, Excel
+- **Data Visualization:** Tableau, Matplotlib, Dashboard Design
+- **Analytical Methods:** KPI Development, Exploratory Data Analysis, Statistical Analysis, Sensitivity Analysis
+- **Data Processing & Quality:** ETL, Data Cleaning, Data Validation, API Integration
+- **Cloud:** AWS S3, AWS Athena
+- **Development Tools:** Git, GitHub, Jupyter Notebook
 
 ## Contact
 
-* [Portfolio](https://portfolio-rust-kappa-38.vercel.app)
-* [LinkedIn](https://linkedin.com/in/haneul-jang-data-analyst/)
-* Email: `haneul110721@gmail.com`
+- [Portfolio](https://portfolio-rust-kappa-38.vercel.app)
+- [LinkedIn](https://linkedin.com/in/haneul-jang-data-analyst/)
+- Email: haneul110721@gmail.com
